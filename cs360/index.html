@@ -1,1 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CS 360 | CS 499 ePortfolio</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      line-height: 1.6;
+      background-color: #fafafa;
+    }
+    header {
+      background-color: #ffffff;
+      border-bottom: 1px solid #ddd;
+      padding: 24px;
+    }
+    nav a {
+      margin-right: 16px;
+      text-decoration: none;
+      font-weight: bold;
+      color: #0366d6;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    main {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 24px;
+      background-color: #ffffff;
+    }
+    section {
+      margin-bottom: 40px;
+    }
+    .links a {
+      display: inline-block;
+      margin-right: 16px;
+      font-weight: bold;
+    }
+    h1, h2, h3 {
+      color: #222;
+    }
+  </style>
+</head>
 
+<body>
+
+<header>
+  <h1>CS 360 — Software Design and Engineering</h1>
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="../code-review/index.html">Code Review</a>
+    <a href="../cs360/index.html">CS 360</a>
+    <a href="../cs320/index.html">CS 320</a>
+    <a href="../cs465/index.html">CS 465</a>
+  </nav>
+</header>
+
+<main>
+
+  <section>
+    <h2>Artifact Overview</h2>
+    <p>
+      This artifact represents my CS 360 enhancement focused on software design and engineering.
+      It includes both the original and enhanced versions of an Android-based mobile application,
+      along with a narrative describing the improvements, skills demonstrated, and alignment to
+      CS 499 course outcomes.
+    </p>
+
+    <div class="links">
+      <a href="./original/">View Original Files</a>
+      <a href="./enhanced/">View Enhanced Files</a>
+    </div>
+  </section>
+
+  <section>
+    <h2>Artifact Narrative</h2>
+
+    <p><strong>Artifact:</strong> Android Event-Tracking Application</p>
+    <p><strong>Category:</strong> Software Design and Engineering</p>
+
+    <h3>Artifact Description</h3>
+    <p>
+      This artifact is an Android-based event-tracking application originally created during my
+      CS 360 course. The application allows users to create an account, log in securely, manage a
+      list of events, and receive reminders when events are scheduled. The original version
+      implemented core functionality using activity-centric logic and a local SQLite database,
+      with reminders handled through direct application logic.
+    </p>
+
+    <p>
+      This artifact was selected for enhancement because it provided a strong functional baseline
+      while offering clear opportunities to improve architectural design, maintainability,
+      security, and alignment with modern mobile development standards.
+    </p>
+
+    <h3>Justification for Inclusion in the ePortfolio</h3>
+    <p>
+      I included this artifact in my ePortfolio because it best demonstrates my ability to apply
+      software design and engineering principles to a real-world mobile application. The
+      enhancement focused on restructuring the application into a more scalable, testable, and
+      secure architecture while preserving all original functionality.
+    </p>
+
+    <p>
+      The enhanced version refactors the project to follow a clean separation of concerns by
+      introducing a repository-based data layer and a Room-backed persistence model. Instead of
+      allowing the user interface to directly interact with raw SQL operations, database access
+      is now abstracted through entities, DAOs, and a centralized repository. This improves code
+      readability, reduces coupling, and makes the application easier to maintain and extend.
+    </p>
+
+    <p>
+      Security was also a major focus of the enhancement. User credentials are no longer stored
+      in plaintext. Passwords are now hashed using a strong key-derivation function with per-user
+      salts, and sensitive session data is stored using encrypted shared preferences. These
+      changes significantly reduce the risk of credential exposure and align the application
+      with secure coding best practices.
+    </p>
+
+    <p>
+      Additionally, background event reminders were refactored to use WorkManager, allowing
+      reminders to be delivered reliably even when the application is not actively running.
+      Permission handling for SMS notifications was centralized and designed with graceful
+      fallbacks, ensuring that the application remains functional and user-friendly even when
+      permissions are denied.
+    </p>
+
+    <p>
+      This artifact demonstrates my ability to design maintainable software systems, apply
+      industry-standard tools, and make thoughtful trade-offs between complexity, usability,
+      and security.
+    </p>
+
+    <h3>Reflection on the Enhancement Process</h3>
+    <p>
+      Enhancing this artifact reinforced the importance of architectural decisions early in the
+      development lifecycle. Migrating from an activity-centric design to a layered architecture
+      required careful planning to avoid breaking existing functionality while improving
+      structure. One of the main challenges was ensuring that database operations, background
+      work, and UI updates remained synchronized without reintroducing tight coupling.
+    </p>
+
+    <p>
+      I also gained deeper experience implementing secure authentication workflows. Designing
+      password hashing and encrypted local storage emphasized how security considerations must
+      be integrated into application design rather than treated as an afterthought. These
+      changes required balancing usability with the protection of sensitive data, especially in
+      a mobile environment.
+    </p>
+
+    <p>
+      Instructor feedback influenced several decisions during the enhancement, particularly
+      around clarity of structure and documentation. I focused on writing cleaner, more
+      descriptive code and organizing components so that another developer could easily
+      understand the application’s flow and intent.
+    </p>
+
+    <p>
+      Overall, the artifact was significantly improved in terms of maintainability, security,
+      and scalability. The enhancement fully supports course outcomes related to professional
+      communication, software design, use of industry tools, and security awareness. It also
+      partially supports algorithmic decision-making through architectural trade-offs, though
+      algorithmic analysis is demonstrated more directly in a separate artifact.
+    </p>
+
+  </section>
+
+</main>
+
+</body>
+</html>
