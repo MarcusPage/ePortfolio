@@ -4,24 +4,140 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Code Review | CS 499 ePortfolio</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      line-height: 1.6;
+      background-color: #fafafa;
+    }
+    header {
+      background-color: #ffffff;
+      border-bottom: 1px solid #ddd;
+      padding: 24px;
+    }
+    nav a {
+      margin-right: 16px;
+      text-decoration: none;
+      font-weight: bold;
+      color: #0366d6;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    main {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 24px;
+      background-color: #ffffff;
+    }
+    section {
+      margin-bottom: 40px;
+    }
+    video {
+      width: 100%;
+      max-width: 900px;
+      margin-top: 16px;
+      border: 1px solid #ccc;
+    }
+    h1, h2, h3 {
+      color: #222;
+    }
+  </style>
 </head>
+
 <body>
+
+<header>
   <h1>Informal Code Review</h1>
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="../code-review/index.html">Code Review</a>
+    <a href="../cs360/index.html">CS 360</a>
+    <a href="../cs320/index.html">CS 320</a>
+    <a href="../cs465/index.html">CS 465</a>
+  </nav>
+</header>
 
-  <p>
-    This page contains my informal code review completed as part of CS 499.
-    The video provides an overview of the selected artifacts, their original
-    functionality, identified areas for improvement, and the planned enhancements
-    across software design and engineering, algorithms and data structures, and databases.
-  </p>
+<main>
 
-  <p>
-    <strong>Code Review Video:</strong><br />
-    <em>(Link or embedded video will be added here.)</em>
-  </p>
+  <section>
+    <h2>Code Review Overview</h2>
+    <p>
+      This informal code review was completed prior to implementing the artifact enhancements
+      included in this ePortfolio. The purpose of the review was to analyze existing functionality,
+      identify areas for improvement, and outline planned enhancements aligned with the CS 499
+      course outcomes.
+    </p>
 
-  <p>
-    <a href="../index.html">Return to Home</a>
-  </p>
+    <p>
+      The intended audience for this code review is a technical peer or manager. The review focuses
+      on explaining how the code works at a high level, why specific changes were necessary, and how
+      the proposed enhancements would improve maintainability, performance, and security without
+      overloading the discussion with unnecessary technical detail.
+    </p>
+  </section>
+
+  <section>
+    <h2>Code Review Video</h2>
+
+    <video controls>
+      <source src="2025-11-23_18-23-55.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+
+    <p>
+      In this video, I walk through the original implementations for each selected artifact and
+      discuss their core functionality, strengths, and limitations. The review highlights structural,
+      architectural, and security-related areas that could be improved while preserving required
+      behavior.
+    </p>
+  </section>
+
+  <section>
+    <h2>Key Topics Addressed</h2>
+
+    <h3>Existing Functionality</h3>
+    <p>
+      The review provides an overview of how each artifact functions in its original form, including
+      user interaction, data flow, and service responsibilities. This establishes a clear baseline
+      for understanding the scope and intent of the original implementations.
+    </p>
+
+    <h3>Code Analysis</h3>
+    <p>
+      I identify opportunities for improvement related to code organization, separation of concerns,
+      data handling, algorithmic efficiency, testing, and security. Particular attention is given to
+      areas where tighter coupling or limited abstraction could impact maintainability and
+      scalability.
+    </p>
+
+    <h3>Planned Enhancements</h3>
+    <p>
+      The review outlines the planned enhancements for each artifact and explains how those changes
+      align with course outcomes across software design and engineering, algorithms and data
+      structures, and databases. Trade-offs between complexity, usability, and performance are
+      discussed to support informed design decisions.
+    </p>
+  </section>
+
+  <section>
+    <h2>Alignment to Course Outcomes</h2>
+    <p>
+      This code review demonstrates professional communication by clearly articulating technical
+      decisions and planned improvements for a collaborative audience. It supports organizational
+      decision-making by providing context, justification, and rationale for each enhancement.
+    </p>
+
+    <p>
+      The review also reinforces best practices for collaborative environments by modeling how code
+      can be explained, evaluated, and improved through structured analysis and constructive feedback.
+      These practices informed the enhancements implemented in the final artifacts presented in this
+      ePortfolio.
+    </p>
+  </section>
+
+</main>
+
 </body>
 </html>
