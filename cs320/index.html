@@ -1,1 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CS 320 | CS 499 ePortfolio</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      line-height: 1.6;
+      background-color: #fafafa;
+    }
+    header {
+      background-color: #ffffff;
+      border-bottom: 1px solid #ddd;
+      padding: 24px;
+    }
+    nav a {
+      margin-right: 16px;
+      text-decoration: none;
+      font-weight: bold;
+      color: #0366d6;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    main {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 24px;
+      background-color: #ffffff;
+    }
+    section {
+      margin-bottom: 40px;
+    }
+    .links a {
+      display: inline-block;
+      margin-right: 16px;
+      font-weight: bold;
+    }
+    h1, h2, h3 {
+      color: #222;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>CS 320 — Algorithms and Data Structures</h1>
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="../code-review/index.html">Code Review</a>
+    <a href="../cs360/index.html">CS 360</a>
+    <a href="../cs320/index.html">CS 320</a>
+    <a href="../cs465/index.html">CS 465</a>
+  </nav>
+</header>
+
+<main>
+
+  <section>
+    <h2>Artifact Overview</h2>
+    <p>
+      This artifact represents my CS 320 enhancement focused on algorithms and data structures.
+      It includes the original and enhanced versions of a contact management service, along with
+      unit tests and a narrative describing the improvements, skills demonstrated, and alignment
+      to CS 499 course outcomes.
+    </p>
+
+    <div class="links">
+      <a href="./original/">View Original Files</a>
+      <a href="./enhanced/">View Enhanced Files</a>
+    </div>
+  </section>
+
+  <section>
+    <h2>Artifact Narrative</h2>
+
+    <p><strong>Artifact:</strong> Contact Management Service (with Unit Tests)</p>
+    <p><strong>Category:</strong> Algorithms and Data Structures</p>
+
+    <h3>Artifact Description</h3>
+    <p>
+      This artifact is a Java-based contact management service created in CS 320. The project
+      includes a Contact model, a ContactService class responsible for managing contact records,
+      and accompanying JUnit tests validating required constraints and service behavior. The
+      system supports core operations such as adding, deleting, and updating contacts while
+      enforcing data validation rules and uniqueness requirements.
+    </p>
+
+    <p>
+      I selected this artifact because it provided a strong foundation for demonstrating
+      algorithmic decision-making and data structure optimization in a way that can be clearly
+      measured, justified, and tested.
+    </p>
+
+    <h3>Justification for Inclusion in the ePortfolio</h3>
+    <p>
+      I included this artifact in my ePortfolio because it demonstrates my ability to apply data
+      structures and algorithmic reasoning to improve performance, scalability, and usability in a
+      service-layer implementation. The original service supported the required operations using an
+      ID-based map for fast lookups; however, it did not provide efficient support for ordered
+      retrieval or searching contacts by name in a scalable way.
+    </p>
+
+    <p>
+      In the enhanced version, I introduced a secondary sorted index using a TreeMap keyed by
+      contact name while retaining the existing ID-based HashMap. This change allows the system to
+      preserve fast average-time operations for ID-based actions while adding new features that rely
+      on sorted data.
+    </p>
+
+    <p>
+      The enhancements include a dual-index design: a HashMap for average O(1) lookup, update, and
+      delete by contact ID, and a TreeMap for O(log n) ordered insertion and retrieval by name. This
+      design supports retrieving contacts in sorted order by name and enables prefix-based searching
+      using the sorted map’s range-query behavior without scanning the entire dataset.
+    </p>
+
+    <p>
+      These changes demonstrate intentional trade-offs. Maintaining a second index introduces
+      additional memory usage and requires careful synchronization during update and delete
+      operations, but it improves ordered access and search functionality and makes the service more
+      scalable as the number of contacts grows.
+    </p>
+
+    <p>
+      This artifact also demonstrates strong alignment between implementation and verification. The
+      test suite was expanded to validate the new behaviors (sorted retrieval and prefix-based
+      search), reinforcing reliability and demonstrating professional development practices.
+    </p>
+
+    <h3>Reflection on the Enhancement Process</h3>
+    <p>
+      Enhancing this artifact strengthened my ability to connect algorithmic concepts to real
+      implementation outcomes. The most important learning outcome was recognizing that improving a
+      system is not only about faster runtime for one function, but about designing a structure that
+      supports the full set of required behaviors efficiently. Adding a TreeMap required careful
+      attention to how contacts are added, updated, and removed so both data structures remain
+      consistent at all times.
+    </p>
+
+    <p>
+      A key challenge was designing name-based indexing in a way that stays correct across updates
+      while still supporting efficient lookup and ordering. Another challenge was ensuring that the
+      tests clearly proved correctness for the enhanced behaviors, not just the original requirements.
+      Expanding the test coverage helped confirm that the enhanced design did not regress core
+      functions while adding more advanced data access patterns.
+    </p>
+
+    <p>
+      Overall, this artifact was improved by expanding its complexity in a purposeful, measurable
+      way. It demonstrates my ability to select appropriate data structures, analyze and communicate
+      performance trade-offs, and validate enhancements through automated testing. These enhancements
+      strongly support course outcomes related to algorithmic problem solving, professional-quality
+      technical communication, and the use of well-founded tools and practices in software development.
+    </p>
+
+  </section>
+
+</main>
+
+</body>
+</html>
 
