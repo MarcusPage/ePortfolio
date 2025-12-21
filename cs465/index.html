@@ -4,15 +4,45 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>CS 465 | CS 499 ePortfolio</title>
+
   <style>
-    body { font-family: Arial, sans-serif; margin: 0; line-height: 1.6; background: #fafafa; }
-    header { background: #fff; border-bottom: 1px solid #ddd; padding: 24px; }
-    nav a { margin-right: 16px; text-decoration: none; font-weight: bold; color: #0366d6; }
-    nav a:hover { text-decoration: underline; }
-    main { max-width: 960px; margin: 0 auto; padding: 24px; background: #fff; }
-    section { margin-bottom: 40px; }
-    .links a { display: inline-block; margin-right: 16px; font-weight: bold; }
-    h1, h2, h3 { color: #222; }
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      line-height: 1.6;
+      background-color: #fafafa;
+    }
+    header {
+      background-color: #ffffff;
+      border-bottom: 1px solid #ddd;
+      padding: 24px;
+    }
+    nav a {
+      margin-right: 16px;
+      text-decoration: none;
+      font-weight: bold;
+      color: #0366d6;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    main {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 24px;
+      background-color: #ffffff;
+    }
+    section {
+      margin-bottom: 40px;
+    }
+    .links a {
+      display: inline-block;
+      margin-right: 16px;
+      font-weight: bold;
+    }
+    h1, h2, h3 {
+      color: #222;
+    }
   </style>
 </head>
 
@@ -34,22 +64,113 @@
   <section>
     <h2>Artifact Files</h2>
     <p>
-      The links below point directly to the original and enhanced artifact ZIP files based on the current repository structure.
+      The links below provide direct access to the original and enhanced versions of the CS 465
+      Travlr backend database artifact based on the current repository structure.
     </p>
 
     <div class="links">
-      <a href="./cs465/original/CS_465_travlr_original.zip">Download Original Files (ZIP)</a>
-      <a href="./cs465/enhanced/CS_465_travlr_MarcusPage_enhanced.zip">Download Enhanced Files (ZIP)</a>
+      <a href="./cs465/original/CS_465_travlr_original.zip">
+        Download Original Files (ZIP)
+      </a>
+
+      <a href="./cs465/cs465/enhanced/CS_465_travlr_MarcusPage_enhanced.zip">
+        Download Enhanced Files (ZIP)
+      </a>
     </div>
   </section>
 
   <section>
     <h2>Artifact Narrative</h2>
+
+    <h3>Artifact Description</h3>
     <p>
-      This page presents my CS 465 enhancement demonstrating database integration and full-stack development practices. It includes the
-      original and enhanced versions of the Travlr application and supporting documentation. (Narrative content can be inserted here
-      following the same structure used for CS 360 and CS 320.)
+      This artifact is the database-backed backend component of the Travlr travel booking
+      application developed in CS 465. The project supports core functionality for managing
+      trips, destinations, and related travel data through a structured backend service.
+      The original implementation provided basic data storage and retrieval using a MongoDB
+      database with minimal validation, limited performance optimization, and straightforward
+      query handling.
     </p>
+
+    <p>
+      This artifact was selected for enhancement because it provided a realistic full-stack
+      context in which database design, query efficiency, data integrity, and security
+      considerations could be meaningfully improved and evaluated.
+    </p>
+
+    <h3>Justification for Inclusion in the ePortfolio</h3>
+    <p>
+      I included this artifact in my ePortfolio because it demonstrates my ability to design,
+      optimize, and secure a database layer that supports scalable application behavior.
+      The enhancement focused on improving schema design, query performance, data validation,
+      and security-aware data access, all of which are essential skills in professional
+      software development.
+    </p>
+
+    <p>
+      In the enhanced version, the data model was refined to better reflect real-world
+      relationships and usage patterns. Schema definitions were strengthened with validation
+      rules to enforce data integrity and prevent malformed or incomplete records from entering
+      the system. This shift reduced reliance on application-level assumptions and moved
+      responsibility for correctness closer to the data layer.
+    </p>
+
+    <p>
+      Performance improvements were implemented by optimizing query structures and introducing
+      indexing and pagination strategies where appropriate. These changes allow the system to
+      scale more effectively as the dataset grows, reducing unnecessary collection scans and
+      improving response consistency. Aggregation pipelines were also introduced to support
+      more advanced queries and reporting-style operations, demonstrating the ability to derive
+      meaningful insights directly from the database rather than pushing unnecessary processing
+      into the application layer.
+    </p>
+
+    <p>
+      Security considerations were addressed by validating and sanitizing inputs before database
+      operations and limiting the exposure of sensitive fields in query responses.
+      Environment-based configuration was used to separate runtime concerns from source code,
+      reinforcing secure deployment practices and reducing the risk of configuration leakage.
+    </p>
+
+    <p>
+      This artifact demonstrates my ability to apply database best practices in a way that
+      balances performance, maintainability, and security while supporting the needs of a
+      full-stack application.
+    </p>
+
+    <h3>Reflection on the Enhancement Process</h3>
+    <p>
+      Enhancing this artifact reinforced the importance of treating the database as an active
+      component of system design rather than a passive storage mechanism. One of the key
+      lessons learned was how thoughtful schema design and indexing decisions can significantly
+      influence application performance and scalability without increasing application
+      complexity.
+    </p>
+
+    <p>
+      A challenge during the enhancement process was determining where responsibilities should
+      reside between the application layer and the database layer. Moving validation and
+      filtering closer to the database improved reliability but required careful planning to
+      ensure flexibility was not lost. Introducing aggregation pipelines required a deeper
+      understanding of query execution order and performance trade-offs, especially when
+      balancing readability against efficiency.
+    </p>
+
+    <p>
+      Instructor feedback emphasized clarity and professionalism in structure, which guided
+      improvements to documentation, organization, and consistency across database access
+      patterns. These changes made the backend better suited for collaboration and future
+      extension.
+    </p>
+
+    <p>
+      Overall, the enhanced artifact demonstrates a stronger command of database modeling,
+      performance optimization, and security-aware design. It fully supports course outcomes
+      related to the use of industry-standard tools and techniques, algorithmic decision-making
+      through query optimization, professional communication of technical design, and the
+      development of a security mindset when working with data-driven systems.
+    </p>
+
   </section>
 
 </main>
