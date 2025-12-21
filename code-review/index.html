@@ -34,15 +34,24 @@
     section {
       margin-bottom: 40px;
     }
-    video {
-      width: 100%;
-      max-width: 900px;
-      margin-top: 16px;
+    .video-wrap {
+      position: relative;
+      padding-bottom: 56.25%;
+      height: 0;
+      overflow: hidden;
       border: 1px solid #ccc;
+      margin-top: 16px;
     }
-    h1, h2, h3 {
-      color: #222;
+    .video-wrap iframe {
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
     }
+    h1, h2, h3 { color: #222; }
+    .note { font-size: 0.95em; color: #444; }
+    .links a { font-weight: bold; }
   </style>
 </head>
 
@@ -64,33 +73,39 @@
   <section>
     <h2>Code Review Overview</h2>
     <p>
-      This informal code review was completed prior to implementing the artifact enhancements
-      included in this ePortfolio. The purpose of the review was to analyze existing functionality,
-      identify areas for improvement, and outline planned enhancements aligned with the CS 499
-      course outcomes.
+      This informal code review was completed prior to implementing the artifact enhancements included in this
+      ePortfolio. The purpose of the review was to analyze existing functionality, identify areas for improvement,
+      and outline planned enhancements aligned with the CS 499 course outcomes.
     </p>
 
     <p>
-      The intended audience for this code review is a technical peer or manager. The review focuses
-      on explaining how the code works at a high level, why specific changes were necessary, and how
-      the proposed enhancements would improve maintainability, performance, and security without
-      overloading the discussion with unnecessary technical detail.
+      The intended audience for this code review is a technical peer or manager. The review focuses on explaining
+      how the code works at a high level, why specific changes were necessary, and how the proposed enhancements
+      would improve maintainability, performance, and security.
     </p>
   </section>
 
   <section>
     <h2>Code Review Video</h2>
 
-    <video controls>
-      <source src="2025-11-23_18-23-55.mp4" type="video/mp4">
-      Your browser does not support the video tag.
-    </video>
+    <div class="video-wrap">
+      <iframe
+        src="https://www.youtube-nocookie.com/embed/fFh48-KCgv0"
+        title="CS 499 Code Review"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        allowfullscreen>
+      </iframe>
+    </div>
+
+    <p class="note">
+      If the embedded player does not load, you can open the video directly here:
+      <span class="links"><a href="https://youtu.be/fFh48-KCgv0" target="_blank" rel="noopener">YouTube link</a></span>
+    </p>
 
     <p>
-      In this video, I walk through the original implementations for each selected artifact and
-      discuss their core functionality, strengths, and limitations. The review highlights structural,
-      architectural, and security-related areas that could be improved while preserving required
-      behavior.
+      In this video, I walk through the original implementations for each selected artifact and discuss their core
+      functionality, strengths, and limitations. The review highlights structural, architectural, and security-related
+      areas that could be improved while preserving required behavior.
     </p>
   </section>
 
@@ -99,41 +114,37 @@
 
     <h3>Existing Functionality</h3>
     <p>
-      The review provides an overview of how each artifact functions in its original form, including
-      user interaction, data flow, and service responsibilities. This establishes a clear baseline
-      for understanding the scope and intent of the original implementations.
+      The review provides an overview of how each artifact functions in its original form, including user interaction,
+      data flow, and service responsibilities. This establishes a clear baseline for understanding the scope and intent
+      of the original implementations.
     </p>
 
     <h3>Code Analysis</h3>
     <p>
-      I identify opportunities for improvement related to code organization, separation of concerns,
-      data handling, algorithmic efficiency, testing, and security. Particular attention is given to
-      areas where tighter coupling or limited abstraction could impact maintainability and
-      scalability.
+      I identify opportunities for improvement related to code organization, separation of concerns, data handling,
+      algorithmic efficiency, testing, and security. Particular attention is given to areas where tight coupling or
+      limited abstraction could impact maintainability and scalability.
     </p>
 
     <h3>Planned Enhancements</h3>
     <p>
-      The review outlines the planned enhancements for each artifact and explains how those changes
-      align with course outcomes across software design and engineering, algorithms and data
-      structures, and databases. Trade-offs between complexity, usability, and performance are
-      discussed to support informed design decisions.
+      The review outlines the planned enhancements for each artifact and explains how those changes align with course
+      outcomes across software design and engineering, algorithms and data structures, and databases. Trade-offs between
+      complexity, usability, and performance are discussed to support informed design decisions.
     </p>
   </section>
 
   <section>
     <h2>Alignment to Course Outcomes</h2>
     <p>
-      This code review demonstrates professional communication by clearly articulating technical
-      decisions and planned improvements for a collaborative audience. It supports organizational
-      decision-making by providing context, justification, and rationale for each enhancement.
+      This code review demonstrates professional communication by clearly articulating technical decisions and planned
+      improvements for a collaborative audience. It supports decision-making by providing context and rationale for the
+      enhancements implemented in the final artifacts presented in this ePortfolio.
     </p>
 
     <p>
-      The review also reinforces best practices for collaborative environments by modeling how code
-      can be explained, evaluated, and improved through structured analysis and constructive feedback.
-      These practices informed the enhancements implemented in the final artifacts presented in this
-      ePortfolio.
+      The review also reflects best practices for collaborative environments by modeling how code can be explained,
+      evaluated, and improved through structured analysis and constructive feedback.
     </p>
   </section>
 
